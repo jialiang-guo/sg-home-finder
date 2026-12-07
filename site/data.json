@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-06T07:27:58.424197+00:00",
-  "last_success": "2026-12-06T07:27:58.424197+00:00",
+  "updated_at": "2026-12-07T08:03:28.385771+00:00",
+  "last_success": "2026-12-07T08:03:28.385771+00:00",
   "criteria": {
     "budget": 2500,
     "max_age": 10,
@@ -35,6 +35,10 @@
     "refreshed": 16,
     "errors": [
       {
+        "url": "https://rentinsingapore.com.sg/ID762533",
+        "error": "'utf-8' codec can't decode byte 0xed in position 15317: invalid continuation byte"
+      },
+      {
         "url": "https://rentinsingapore.com.sg/ID762414",
         "error": "'utf-8' codec can't decode byte 0xed in position 15316: invalid continuation byte"
       },
@@ -45,10 +49,6 @@
       {
         "url": "https://rentinsingapore.com.sg/ID762116",
         "error": "'utf-8' codec can't decode byte 0xed in position 15316: invalid continuation byte"
-      },
-      {
-        "url": "https://rentinsingapore.com.sg/ID761043",
-        "error": "'utf-8' codec can't decode byte 0xed in position 15304: invalid continuation byte"
       }
     ]
   },
@@ -187,7 +187,7 @@
       "availability": "unknown",
       "published": "15.11.2026",
       "first_seen": "2026-10-18T14:23:19.630857+00:00",
-      "last_seen": "2026-12-06T07:27:58.424197+00:00",
+      "last_seen": "2026-12-07T08:03:28.385771+00:00",
       "stale": false,
       "price_history": [
         {
@@ -4345,7 +4345,7 @@
       "availability": "unknown",
       "published": "06.11.2026",
       "first_seen": "2026-11-07T05:55:56.904372+00:00",
-      "last_seen": "2026-12-06T07:27:58.424197+00:00",
+      "last_seen": "2026-12-07T08:03:28.385771+00:00",
       "stale": false,
       "price_history": [
         {
@@ -4561,7 +4561,7 @@
       "availability": "unknown",
       "published": "09.11.2026",
       "first_seen": "2026-11-09T06:23:18.425137+00:00",
-      "last_seen": "2026-12-06T07:27:58.424197+00:00",
+      "last_seen": "2026-12-07T08:03:28.385771+00:00",
       "stale": false,
       "price_history": [
         {
@@ -4671,7 +4671,7 @@
       "availability": "unknown",
       "published": "11.11.2026",
       "first_seen": "2026-11-11T06:13:23.281828+00:00",
-      "last_seen": "2026-12-06T07:27:58.424197+00:00",
+      "last_seen": "2026-12-07T08:03:28.385771+00:00",
       "stale": false,
       "price_history": [
         {
@@ -4936,7 +4936,7 @@
       "availability": "unknown",
       "published": "13.11.2026",
       "first_seen": "2026-11-13T06:41:57.360417+00:00",
-      "last_seen": "2026-12-06T07:27:58.424197+00:00",
+      "last_seen": "2026-12-07T08:03:28.385771+00:00",
       "stale": false,
       "price_history": [
         {
@@ -5258,7 +5258,7 @@
       "availability": "unknown",
       "published": "15.11.2026",
       "first_seen": "2026-11-16T06:25:11.990510+00:00",
-      "last_seen": "2026-12-06T07:27:58.424197+00:00",
+      "last_seen": "2026-12-07T08:03:28.385771+00:00",
       "stale": false,
       "price_history": [
         {
@@ -5311,7 +5311,7 @@
       "availability": "unknown",
       "published": "15.11.2026",
       "first_seen": "2026-11-16T06:25:11.990510+00:00",
-      "last_seen": "2026-12-06T07:27:58.424197+00:00",
+      "last_seen": "2026-12-07T08:03:28.385771+00:00",
       "stale": false,
       "price_history": [
         {
@@ -5364,7 +5364,7 @@
       "availability": "unknown",
       "published": "17.11.2026",
       "first_seen": "2026-11-18T07:25:10.350784+00:00",
-      "last_seen": "2026-12-06T07:27:58.424197+00:00",
+      "last_seen": "2026-12-07T08:03:28.385771+00:00",
       "stale": false,
       "price_history": [
         {
@@ -5527,7 +5527,7 @@
       "availability": "unknown",
       "published": "19.11.2026",
       "first_seen": "2026-11-19T07:22:18.295952+00:00",
-      "last_seen": "2026-12-06T07:27:58.424197+00:00",
+      "last_seen": "2026-12-07T08:03:28.385771+00:00",
       "stale": false,
       "price_history": [
         {
@@ -5633,7 +5633,7 @@
       "availability": "unknown",
       "published": "20.11.2026",
       "first_seen": "2026-11-20T07:12:37.276114+00:00",
-      "last_seen": "2026-12-06T07:27:58.424197+00:00",
+      "last_seen": "2026-12-07T08:03:28.385771+00:00",
       "stale": false,
       "price_history": [
         {
@@ -5800,7 +5800,7 @@
       "availability": "unknown",
       "published": "21.11.2026",
       "first_seen": "2026-11-21T07:03:39.504056+00:00",
-      "last_seen": "2026-12-06T07:27:58.424197+00:00",
+      "last_seen": "2026-12-07T08:03:28.385771+00:00",
       "stale": false,
       "price_history": [
         {
@@ -6065,7 +6065,7 @@
       "availability": "unknown",
       "published": "22.11.2026",
       "first_seen": "2026-11-23T07:33:58.429327+00:00",
-      "last_seen": "2026-12-06T07:27:58.424197+00:00",
+      "last_seen": "2026-12-07T08:03:28.385771+00:00",
       "stale": false,
       "price_history": [
         {
@@ -6599,7 +6599,7 @@
       "availability": "unknown",
       "published": "01.12.2026",
       "first_seen": "2026-12-01T16:02:07.005565+00:00",
-      "last_seen": "2026-12-06T07:27:58.424197+00:00",
+      "last_seen": "2026-12-07T08:03:28.385771+00:00",
       "stale": false,
       "price_history": [
         {
@@ -6656,7 +6656,7 @@
       "availability": "unknown",
       "published": "01.12.2026",
       "first_seen": "2026-12-02T21:37:10.451276+00:00",
-      "last_seen": "2026-12-06T07:27:58.424197+00:00",
+      "last_seen": "2026-12-07T08:03:28.385771+00:00",
       "stale": false,
       "price_history": [
         {
@@ -6709,7 +6709,7 @@
       "availability": "unknown",
       "published": "03.12.2026",
       "first_seen": "2026-12-04T01:03:25.651012+00:00",
-      "last_seen": "2026-12-06T07:27:58.424197+00:00",
+      "last_seen": "2026-12-07T08:03:28.385771+00:00",
       "stale": false,
       "price_history": [
         {
@@ -6762,7 +6762,7 @@
       "availability": "unknown",
       "published": "03.12.2026",
       "first_seen": "2026-12-04T01:03:25.651012+00:00",
-      "last_seen": "2026-12-06T07:27:58.424197+00:00",
+      "last_seen": "2026-12-07T08:03:28.385771+00:00",
       "stale": false,
       "price_history": [
         {
