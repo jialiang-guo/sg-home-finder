@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-14T13:59:14.543192+00:00",
-  "last_success": "2026-12-14T13:59:14.543192+00:00",
+  "updated_at": "2026-12-15T19:30:17.523739+00:00",
+  "last_success": "2026-12-15T19:30:17.523739+00:00",
   "criteria": {
     "budget": 2500,
     "max_age": 10,
@@ -187,7 +187,7 @@
       "availability": "unknown",
       "published": "15.11.2026",
       "first_seen": "2026-10-18T14:23:19.630857+00:00",
-      "last_seen": "2026-12-14T13:59:14.543192+00:00",
+      "last_seen": "2026-12-15T19:30:17.523739+00:00",
       "stale": false,
       "price_history": [
         {
@@ -632,8 +632,8 @@
       "url": "https://rentinsingapore.com.sg/ID808453",
       "title": "Room for Rent – HERITAGE VIEW TOWER A #05-08 (ECON 1)",
       "source": "RentInSingapore",
-      "price": 1290.0,
-      "station": null,
+      "price": 1250.0,
+      "station": "Buona Vista",
       "walk_minutes": null,
       "amenities": {
         "gym": {
@@ -664,19 +664,23 @@
       "room": "unknown",
       "built": null,
       "condo": true,
-      "property_type": "condo",
+      "property_type": "hdb",
       "availability": "unknown",
-      "published": "12.10.2026",
+      "published": "15.12.2026",
       "first_seen": "2026-10-18T14:23:19.630857+00:00",
-      "last_seen": "2026-10-18T15:48:53.460522+00:00",
-      "stale": true,
+      "last_seen": "2026-12-15T19:30:17.523739+00:00",
+      "stale": false,
       "price_history": [
         {
           "at": "2026-10-18T14:23:19.630857+00:00",
           "price": 1290.0
+        },
+        {
+          "at": "2026-12-15T19:30:17.523739+00:00",
+          "price": 1250.0
         }
       ],
-      "status": "review",
+      "status": "excluded",
       "listing_key": "RentInSingapore:808453",
       "source_id": "808453"
     },
@@ -686,7 +690,7 @@
       "title": "Room for Rent – HERITAGE VIEW TOWER A #05-08 (ECON 1)",
       "source": "RentInSingapore",
       "price": 1200.0,
-      "station": null,
+      "station": "Buona Vista",
       "walk_minutes": null,
       "amenities": {
         "gym": {
@@ -717,19 +721,19 @@
       "room": "unknown",
       "built": null,
       "condo": true,
-      "property_type": "condo",
+      "property_type": "hdb",
       "availability": "unknown",
-      "published": "12.10.2026",
+      "published": "15.12.2026",
       "first_seen": "2026-10-18T14:23:19.630857+00:00",
-      "last_seen": "2026-10-18T15:48:53.460522+00:00",
-      "stale": true,
+      "last_seen": "2026-12-15T19:30:17.523739+00:00",
+      "stale": false,
       "price_history": [
         {
           "at": "2026-10-18T14:23:19.630857+00:00",
           "price": 1200.0
         }
       ],
-      "status": "review",
+      "status": "excluded",
       "listing_key": "RentInSingapore:808456",
       "source_id": "808456"
     },
@@ -5259,7 +5263,7 @@
       "published": "15.11.2026",
       "first_seen": "2026-11-16T06:25:11.990510+00:00",
       "last_seen": "2026-12-14T13:59:14.543192+00:00",
-      "stale": false,
+      "stale": true,
       "price_history": [
         {
           "at": "2026-11-16T06:25:11.990510+00:00",
@@ -5312,7 +5316,7 @@
       "published": "15.11.2026",
       "first_seen": "2026-11-16T06:25:11.990510+00:00",
       "last_seen": "2026-12-14T13:59:14.543192+00:00",
-      "stale": false,
+      "stale": true,
       "price_history": [
         {
           "at": "2026-11-16T06:25:11.990510+00:00",
@@ -5365,7 +5369,7 @@
       "published": "17.11.2026",
       "first_seen": "2026-11-18T07:25:10.350784+00:00",
       "last_seen": "2026-12-14T13:59:14.543192+00:00",
-      "stale": false,
+      "stale": true,
       "price_history": [
         {
           "at": "2026-11-18T07:25:10.350784+00:00",
@@ -5527,7 +5531,7 @@
       "availability": "unknown",
       "published": "19.11.2026",
       "first_seen": "2026-11-19T07:22:18.295952+00:00",
-      "last_seen": "2026-12-14T13:59:14.543192+00:00",
+      "last_seen": "2026-12-15T19:30:17.523739+00:00",
       "stale": false,
       "price_history": [
         {
@@ -5633,7 +5637,7 @@
       "availability": "unknown",
       "published": "20.11.2026",
       "first_seen": "2026-11-20T07:12:37.276114+00:00",
-      "last_seen": "2026-12-14T13:59:14.543192+00:00",
+      "last_seen": "2026-12-15T19:30:17.523739+00:00",
       "stale": false,
       "price_history": [
         {
@@ -5800,7 +5804,7 @@
       "availability": "unknown",
       "published": "21.11.2026",
       "first_seen": "2026-11-21T07:03:39.504056+00:00",
-      "last_seen": "2026-12-14T13:59:14.543192+00:00",
+      "last_seen": "2026-12-15T19:30:17.523739+00:00",
       "stale": false,
       "price_history": [
         {
@@ -6065,7 +6069,7 @@
       "availability": "unknown",
       "published": "22.11.2026",
       "first_seen": "2026-11-23T07:33:58.429327+00:00",
-      "last_seen": "2026-12-14T13:59:14.543192+00:00",
+      "last_seen": "2026-12-15T19:30:17.523739+00:00",
       "stale": false,
       "price_history": [
         {
@@ -6599,7 +6603,7 @@
       "availability": "unknown",
       "published": "01.12.2026",
       "first_seen": "2026-12-01T16:02:07.005565+00:00",
-      "last_seen": "2026-12-14T13:59:14.543192+00:00",
+      "last_seen": "2026-12-15T19:30:17.523739+00:00",
       "stale": false,
       "price_history": [
         {
@@ -6656,7 +6660,7 @@
       "availability": "unknown",
       "published": "01.12.2026",
       "first_seen": "2026-12-02T21:37:10.451276+00:00",
-      "last_seen": "2026-12-14T13:59:14.543192+00:00",
+      "last_seen": "2026-12-15T19:30:17.523739+00:00",
       "stale": false,
       "price_history": [
         {
@@ -6709,7 +6713,7 @@
       "availability": "unknown",
       "published": "03.12.2026",
       "first_seen": "2026-12-04T01:03:25.651012+00:00",
-      "last_seen": "2026-12-14T13:59:14.543192+00:00",
+      "last_seen": "2026-12-15T19:30:17.523739+00:00",
       "stale": false,
       "price_history": [
         {
@@ -6762,7 +6766,7 @@
       "availability": "unknown",
       "published": "03.12.2026",
       "first_seen": "2026-12-04T01:03:25.651012+00:00",
-      "last_seen": "2026-12-14T13:59:14.543192+00:00",
+      "last_seen": "2026-12-15T19:30:17.523739+00:00",
       "stale": false,
       "price_history": [
         {
@@ -6819,7 +6823,7 @@
       "availability": "unknown",
       "published": "08.12.2026",
       "first_seen": "2026-12-08T10:54:20.864409+00:00",
-      "last_seen": "2026-12-14T13:59:14.543192+00:00",
+      "last_seen": "2026-12-15T19:30:17.523739+00:00",
       "stale": false,
       "price_history": [
         {
@@ -6872,7 +6876,7 @@
       "availability": "unknown",
       "published": "08.12.2026",
       "first_seen": "2026-12-08T10:54:20.864409+00:00",
-      "last_seen": "2026-12-14T13:59:14.543192+00:00",
+      "last_seen": "2026-12-15T19:30:17.523739+00:00",
       "stale": false,
       "price_history": [
         {
@@ -6925,7 +6929,7 @@
       "availability": "unknown",
       "published": "03.12.2026",
       "first_seen": "2026-12-08T10:54:20.864409+00:00",
-      "last_seen": "2026-12-14T13:59:14.543192+00:00",
+      "last_seen": "2026-12-15T19:30:17.523739+00:00",
       "stale": false,
       "price_history": [
         {
@@ -6978,7 +6982,7 @@
       "availability": "unknown",
       "published": "10.12.2026",
       "first_seen": "2026-12-10T14:27:03.505944+00:00",
-      "last_seen": "2026-12-14T13:59:14.543192+00:00",
+      "last_seen": "2026-12-15T19:30:17.523739+00:00",
       "stale": false,
       "price_history": [
         {
@@ -6989,6 +6993,59 @@
       "status": "excluded",
       "listing_key": "RentInSingapore:743438",
       "source_id": "743438"
+    },
+    {
+      "id": "d01ee26e9e825247b631",
+      "url": "https://rentinsingapore.com.sg/ID825213",
+      "title": "Quiet Room, facing Bukit Timah Hill, 8 mins to Bouna Vista MRT, 3 mins to Ghim Moh wet Market & Hawk",
+      "source": "RentInSingapore",
+      "price": 1000.0,
+      "station": null,
+      "walk_minutes": null,
+      "amenities": {
+        "gym": {
+          "value": null,
+          "evidence": []
+        },
+        "pool": {
+          "value": null,
+          "evidence": []
+        },
+        "bbq": {
+          "value": null,
+          "evidence": []
+        },
+        "tennis": {
+          "value": null,
+          "evidence": []
+        },
+        "playground": {
+          "value": null,
+          "evidence": []
+        },
+        "security": {
+          "value": null,
+          "evidence": []
+        }
+      },
+      "room": "unknown",
+      "built": null,
+      "condo": false,
+      "property_type": "hdb",
+      "availability": "unknown",
+      "published": "14.12.2026",
+      "first_seen": "2026-12-15T19:30:17.523739+00:00",
+      "last_seen": "2026-12-15T19:30:17.523739+00:00",
+      "stale": false,
+      "price_history": [
+        {
+          "at": "2026-12-15T19:30:17.523739+00:00",
+          "price": 1000.0
+        }
+      ],
+      "status": "excluded",
+      "listing_key": "RentInSingapore:825213",
+      "source_id": "825213"
     }
   ]
 }
