@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-15T19:30:17.523739+00:00",
-  "last_success": "2026-12-15T19:30:17.523739+00:00",
+  "updated_at": "2026-12-16T11:43:34.810388+00:00",
+  "last_success": "2026-12-16T11:43:34.810388+00:00",
   "criteria": {
     "budget": 2500,
     "max_age": 10,
@@ -36,19 +36,19 @@
     "errors": [
       {
         "url": "https://rentinsingapore.com.sg/ID762533",
-        "error": "'utf-8' codec can't decode byte 0xed in position 15317: invalid continuation byte"
+        "error": "'utf-8' codec can't decode byte 0xed in position 15623: invalid continuation byte"
       },
       {
         "url": "https://rentinsingapore.com.sg/ID762414",
-        "error": "'utf-8' codec can't decode byte 0xed in position 15316: invalid continuation byte"
+        "error": "'utf-8' codec can't decode byte 0xed in position 15622: invalid continuation byte"
       },
       {
         "url": "https://rentinsingapore.com.sg/ID762173",
-        "error": "'utf-8' codec can't decode byte 0xed in position 15316: invalid continuation byte"
+        "error": "'utf-8' codec can't decode byte 0xed in position 15622: invalid continuation byte"
       },
       {
         "url": "https://rentinsingapore.com.sg/ID762116",
-        "error": "'utf-8' codec can't decode byte 0xed in position 15316: invalid continuation byte"
+        "error": "'utf-8' codec can't decode byte 0xed in position 15622: invalid continuation byte"
       }
     ]
   },
@@ -187,7 +187,7 @@
       "availability": "unknown",
       "published": "15.11.2026",
       "first_seen": "2026-10-18T14:23:19.630857+00:00",
-      "last_seen": "2026-12-15T19:30:17.523739+00:00",
+      "last_seen": "2026-12-16T11:43:34.810388+00:00",
       "stale": false,
       "price_history": [
         {
@@ -668,7 +668,7 @@
       "availability": "unknown",
       "published": "15.12.2026",
       "first_seen": "2026-10-18T14:23:19.630857+00:00",
-      "last_seen": "2026-12-15T19:30:17.523739+00:00",
+      "last_seen": "2026-12-16T11:43:34.810388+00:00",
       "stale": false,
       "price_history": [
         {
@@ -725,7 +725,7 @@
       "availability": "unknown",
       "published": "15.12.2026",
       "first_seen": "2026-10-18T14:23:19.630857+00:00",
-      "last_seen": "2026-12-15T19:30:17.523739+00:00",
+      "last_seen": "2026-12-16T11:43:34.810388+00:00",
       "stale": false,
       "price_history": [
         {
@@ -5531,7 +5531,7 @@
       "availability": "unknown",
       "published": "19.11.2026",
       "first_seen": "2026-11-19T07:22:18.295952+00:00",
-      "last_seen": "2026-12-15T19:30:17.523739+00:00",
+      "last_seen": "2026-12-16T11:43:34.810388+00:00",
       "stale": false,
       "price_history": [
         {
@@ -5602,7 +5602,7 @@
       "title": "🏡 Premium Furnished Room for Rent – Ideal for Professionals / Doctors",
       "source": "RentInSingapore",
       "price": 1350.0,
-      "station": null,
+      "station": "Buona Vista",
       "walk_minutes": null,
       "amenities": {
         "gym": {
@@ -5637,7 +5637,7 @@
       "availability": "unknown",
       "published": "20.11.2026",
       "first_seen": "2026-11-20T07:12:37.276114+00:00",
-      "last_seen": "2026-12-15T19:30:17.523739+00:00",
+      "last_seen": "2026-12-16T11:43:34.810388+00:00",
       "stale": false,
       "price_history": [
         {
@@ -5804,7 +5804,7 @@
       "availability": "unknown",
       "published": "21.11.2026",
       "first_seen": "2026-11-21T07:03:39.504056+00:00",
-      "last_seen": "2026-12-15T19:30:17.523739+00:00",
+      "last_seen": "2026-12-16T11:43:34.810388+00:00",
       "stale": false,
       "price_history": [
         {
@@ -6034,7 +6034,7 @@
       "title": "Aircon Room For Rent",
       "source": "RentInSingapore",
       "price": 1200.0,
-      "station": null,
+      "station": "Buona Vista",
       "walk_minutes": null,
       "amenities": {
         "gym": {
@@ -6069,7 +6069,7 @@
       "availability": "unknown",
       "published": "22.11.2026",
       "first_seen": "2026-11-23T07:33:58.429327+00:00",
-      "last_seen": "2026-12-15T19:30:17.523739+00:00",
+      "last_seen": "2026-12-16T11:43:34.810388+00:00",
       "stale": false,
       "price_history": [
         {
@@ -6603,7 +6603,7 @@
       "availability": "unknown",
       "published": "01.12.2026",
       "first_seen": "2026-12-01T16:02:07.005565+00:00",
-      "last_seen": "2026-12-15T19:30:17.523739+00:00",
+      "last_seen": "2026-12-16T11:43:34.810388+00:00",
       "stale": false,
       "price_history": [
         {
@@ -6660,7 +6660,7 @@
       "availability": "unknown",
       "published": "01.12.2026",
       "first_seen": "2026-12-02T21:37:10.451276+00:00",
-      "last_seen": "2026-12-15T19:30:17.523739+00:00",
+      "last_seen": "2026-12-16T11:43:34.810388+00:00",
       "stale": false,
       "price_history": [
         {
@@ -6713,7 +6713,7 @@
       "availability": "unknown",
       "published": "03.12.2026",
       "first_seen": "2026-12-04T01:03:25.651012+00:00",
-      "last_seen": "2026-12-15T19:30:17.523739+00:00",
+      "last_seen": "2026-12-16T11:43:34.810388+00:00",
       "stale": false,
       "price_history": [
         {
@@ -6766,7 +6766,7 @@
       "availability": "unknown",
       "published": "03.12.2026",
       "first_seen": "2026-12-04T01:03:25.651012+00:00",
-      "last_seen": "2026-12-15T19:30:17.523739+00:00",
+      "last_seen": "2026-12-16T11:43:34.810388+00:00",
       "stale": false,
       "price_history": [
         {
@@ -6823,7 +6823,7 @@
       "availability": "unknown",
       "published": "08.12.2026",
       "first_seen": "2026-12-08T10:54:20.864409+00:00",
-      "last_seen": "2026-12-15T19:30:17.523739+00:00",
+      "last_seen": "2026-12-16T11:43:34.810388+00:00",
       "stale": false,
       "price_history": [
         {
@@ -6841,7 +6841,7 @@
       "title": "3 beds · 2 bath · Room Only",
       "source": "RentInSingapore",
       "price": 700.0,
-      "station": "Queenstown",
+      "station": "Buona Vista",
       "walk_minutes": null,
       "amenities": {
         "gym": {
@@ -6876,7 +6876,7 @@
       "availability": "unknown",
       "published": "08.12.2026",
       "first_seen": "2026-12-08T10:54:20.864409+00:00",
-      "last_seen": "2026-12-15T19:30:17.523739+00:00",
+      "last_seen": "2026-12-16T11:43:34.810388+00:00",
       "stale": false,
       "price_history": [
         {
@@ -6929,7 +6929,7 @@
       "availability": "unknown",
       "published": "03.12.2026",
       "first_seen": "2026-12-08T10:54:20.864409+00:00",
-      "last_seen": "2026-12-15T19:30:17.523739+00:00",
+      "last_seen": "2026-12-16T11:43:34.810388+00:00",
       "stale": false,
       "price_history": [
         {
@@ -6947,7 +6947,7 @@
       "title": "*** Available for Occupancy: High Floor. Unblocked View. Tranquil Surroundings ***",
       "source": "RentInSingapore",
       "price": 1100.0,
-      "station": null,
+      "station": "Buona Vista",
       "walk_minutes": null,
       "amenities": {
         "gym": {
@@ -6982,7 +6982,7 @@
       "availability": "unknown",
       "published": "10.12.2026",
       "first_seen": "2026-12-10T14:27:03.505944+00:00",
-      "last_seen": "2026-12-15T19:30:17.523739+00:00",
+      "last_seen": "2026-12-16T11:43:34.810388+00:00",
       "stale": false,
       "price_history": [
         {
@@ -7000,7 +7000,7 @@
       "title": "Quiet Room, facing Bukit Timah Hill, 8 mins to Bouna Vista MRT, 3 mins to Ghim Moh wet Market & Hawk",
       "source": "RentInSingapore",
       "price": 1000.0,
-      "station": null,
+      "station": "Buona Vista",
       "walk_minutes": null,
       "amenities": {
         "gym": {
@@ -7035,7 +7035,7 @@
       "availability": "unknown",
       "published": "14.12.2026",
       "first_seen": "2026-12-15T19:30:17.523739+00:00",
-      "last_seen": "2026-12-15T19:30:17.523739+00:00",
+      "last_seen": "2026-12-16T11:43:34.810388+00:00",
       "stale": false,
       "price_history": [
         {
