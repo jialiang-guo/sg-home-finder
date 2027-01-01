@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-31T06:15:53.940572+00:00",
-  "last_success": "2026-12-31T06:15:53.940572+00:00",
+  "updated_at": "2027-01-01T06:50:00.359485+00:00",
+  "last_success": "2027-01-01T06:50:00.359485+00:00",
   "criteria": {
     "budget": 2500,
     "max_age": 10,
@@ -32,7 +32,7 @@
   },
   "source_status": {
     "attempted": 20,
-    "refreshed": 14,
+    "refreshed": 15,
     "errors": [
       {
         "url": "https://rentinsingapore.com.sg/ID825498",
@@ -52,10 +52,6 @@
       },
       {
         "url": "https://rentinsingapore.com.sg/ID762173",
-        "error": "'utf-8' codec can't decode byte 0xed in position 15876: invalid continuation byte"
-      },
-      {
-        "url": "https://rentinsingapore.com.sg/ID762116",
         "error": "'utf-8' codec can't decode byte 0xed in position 15876: invalid continuation byte"
       }
     ]
@@ -195,7 +191,7 @@
       "availability": "unknown",
       "published": "15.11.2026",
       "first_seen": "2026-10-18T14:23:19.630857+00:00",
-      "last_seen": "2026-12-31T06:15:53.940572+00:00",
+      "last_seen": "2027-01-01T06:50:00.359485+00:00",
       "stale": false,
       "price_history": [
         {
@@ -676,7 +672,7 @@
       "availability": "unknown",
       "published": "15.12.2026",
       "first_seen": "2026-10-18T14:23:19.630857+00:00",
-      "last_seen": "2026-12-31T06:15:53.940572+00:00",
+      "last_seen": "2027-01-01T06:50:00.359485+00:00",
       "stale": false,
       "price_history": [
         {
@@ -733,7 +729,7 @@
       "availability": "unknown",
       "published": "15.12.2026",
       "first_seen": "2026-10-18T14:23:19.630857+00:00",
-      "last_seen": "2026-12-31T06:15:53.940572+00:00",
+      "last_seen": "2027-01-01T06:50:00.359485+00:00",
       "stale": false,
       "price_history": [
         {
@@ -1638,7 +1634,7 @@
       "availability": "unknown",
       "published": "22.12.2026",
       "first_seen": "2026-10-21T04:43:52.379702+00:00",
-      "last_seen": "2026-12-31T06:15:53.940572+00:00",
+      "last_seen": "2027-01-01T06:50:00.359485+00:00",
       "stale": false,
       "price_history": [
         {
@@ -6611,7 +6607,7 @@
       "availability": "unknown",
       "published": "01.12.2026",
       "first_seen": "2026-12-01T16:02:07.005565+00:00",
-      "last_seen": "2026-12-31T06:15:53.940572+00:00",
+      "last_seen": "2027-01-01T06:50:00.359485+00:00",
       "stale": false,
       "price_history": [
         {
@@ -6668,7 +6664,7 @@
       "availability": "unknown",
       "published": "01.12.2026",
       "first_seen": "2026-12-02T21:37:10.451276+00:00",
-      "last_seen": "2026-12-31T06:15:53.940572+00:00",
+      "last_seen": "2027-01-01T06:50:00.359485+00:00",
       "stale": false,
       "price_history": [
         {
@@ -6721,7 +6717,7 @@
       "availability": "unknown",
       "published": "03.12.2026",
       "first_seen": "2026-12-04T01:03:25.651012+00:00",
-      "last_seen": "2026-12-31T06:15:53.940572+00:00",
+      "last_seen": "2027-01-01T06:50:00.359485+00:00",
       "stale": false,
       "price_history": [
         {
@@ -6736,7 +6732,7 @@
     {
       "id": "ce44180f7a578bbbfb07",
       "url": "https://rentinsingapore.com.sg/ID816626",
-      "title": "Rent for Room @Haw Par Villa",
+      "title": "Rent for Room, Very near NUS@Haw Par Villa",
       "source": "RentInSingapore",
       "price": 1000.0,
       "station": null,
@@ -6774,7 +6770,7 @@
       "availability": "unknown",
       "published": "03.12.2026",
       "first_seen": "2026-12-04T01:03:25.651012+00:00",
-      "last_seen": "2026-12-31T06:15:53.940572+00:00",
+      "last_seen": "2027-01-01T06:50:00.359485+00:00",
       "stale": false,
       "price_history": [
         {
@@ -6831,7 +6827,7 @@
       "availability": "unknown",
       "published": "08.12.2026",
       "first_seen": "2026-12-08T10:54:20.864409+00:00",
-      "last_seen": "2026-12-31T06:15:53.940572+00:00",
+      "last_seen": "2027-01-01T06:50:00.359485+00:00",
       "stale": false,
       "price_history": [
         {
@@ -6884,7 +6880,7 @@
       "availability": "unknown",
       "published": "08.12.2026",
       "first_seen": "2026-12-08T10:54:20.864409+00:00",
-      "last_seen": "2026-12-31T06:15:53.940572+00:00",
+      "last_seen": "2027-01-01T06:50:00.359485+00:00",
       "stale": false,
       "price_history": [
         {
@@ -6899,7 +6895,7 @@
     {
       "id": "68eb7ccb1e62e5725196",
       "url": "https://rentinsingapore.com.sg/ID641576",
-      "title": "Master Bed Room for rent @Haw Par Villa",
+      "title": "Master Bed Room for rent, very near NUS @Haw Par Villa",
       "source": "RentInSingapore",
       "price": 1500.0,
       "station": null,
@@ -6937,7 +6933,7 @@
       "availability": "unknown",
       "published": "03.12.2026",
       "first_seen": "2026-12-08T10:54:20.864409+00:00",
-      "last_seen": "2026-12-31T06:15:53.940572+00:00",
+      "last_seen": "2027-01-01T06:50:00.359485+00:00",
       "stale": false,
       "price_history": [
         {
@@ -6990,7 +6986,7 @@
       "availability": "unknown",
       "published": "10.12.2026",
       "first_seen": "2026-12-10T14:27:03.505944+00:00",
-      "last_seen": "2026-12-31T06:15:53.940572+00:00",
+      "last_seen": "2027-01-01T06:50:00.359485+00:00",
       "stale": false,
       "price_history": [
         {
@@ -7096,7 +7092,7 @@
       "availability": "unknown",
       "published": "22.12.2026",
       "first_seen": "2026-12-23T05:57:58.993334+00:00",
-      "last_seen": "2026-12-31T06:15:53.940572+00:00",
+      "last_seen": "2027-01-01T06:50:00.359485+00:00",
       "stale": false,
       "price_history": [
         {
@@ -7149,7 +7145,7 @@
       "availability": "unknown",
       "published": "26.12.2026",
       "first_seen": "2026-12-27T05:41:18.906472+00:00",
-      "last_seen": "2026-12-31T06:15:53.940572+00:00",
+      "last_seen": "2027-01-01T06:50:00.359485+00:00",
       "stale": false,
       "price_history": [
         {
@@ -7160,6 +7156,59 @@
       "status": "excluded",
       "listing_key": "RentInSingapore:825591",
       "source_id": "825591"
+    },
+    {
+      "id": "71549358a3acb1eb7b3c",
+      "url": "https://rentinsingapore.com.sg/ID825770",
+      "title": "Female Twin share $450",
+      "source": "RentInSingapore",
+      "price": 450.0,
+      "station": "Buona Vista",
+      "walk_minutes": null,
+      "amenities": {
+        "gym": {
+          "value": null,
+          "evidence": []
+        },
+        "pool": {
+          "value": null,
+          "evidence": []
+        },
+        "bbq": {
+          "value": null,
+          "evidence": []
+        },
+        "tennis": {
+          "value": null,
+          "evidence": []
+        },
+        "playground": {
+          "value": null,
+          "evidence": []
+        },
+        "security": {
+          "value": null,
+          "evidence": []
+        }
+      },
+      "room": "common",
+      "built": null,
+      "condo": false,
+      "property_type": "hdb",
+      "availability": "unknown",
+      "published": "31.12.2026",
+      "first_seen": "2027-01-01T06:50:00.359485+00:00",
+      "last_seen": "2027-01-01T06:50:00.359485+00:00",
+      "stale": false,
+      "price_history": [
+        {
+          "at": "2027-01-01T06:50:00.359485+00:00",
+          "price": 450.0
+        }
+      ],
+      "status": "excluded",
+      "listing_key": "RentInSingapore:825770",
+      "source_id": "825770"
     }
   ]
 }
