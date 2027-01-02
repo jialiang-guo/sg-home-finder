@@ -1,6 +1,6 @@
 {
-  "updated_at": "2027-01-01T06:50:00.359485+00:00",
-  "last_success": "2027-01-01T06:50:00.359485+00:00",
+  "updated_at": "2027-01-02T06:06:30.828314+00:00",
+  "last_success": "2027-01-02T06:06:30.828314+00:00",
   "criteria": {
     "budget": 2500,
     "max_age": 10,
@@ -191,7 +191,7 @@
       "availability": "unknown",
       "published": "15.11.2026",
       "first_seen": "2026-10-18T14:23:19.630857+00:00",
-      "last_seen": "2027-01-01T06:50:00.359485+00:00",
+      "last_seen": "2027-01-02T06:06:30.828314+00:00",
       "stale": false,
       "price_history": [
         {
@@ -672,7 +672,7 @@
       "availability": "unknown",
       "published": "15.12.2026",
       "first_seen": "2026-10-18T14:23:19.630857+00:00",
-      "last_seen": "2027-01-01T06:50:00.359485+00:00",
+      "last_seen": "2027-01-02T06:06:30.828314+00:00",
       "stale": false,
       "price_history": [
         {
@@ -729,7 +729,7 @@
       "availability": "unknown",
       "published": "15.12.2026",
       "first_seen": "2026-10-18T14:23:19.630857+00:00",
-      "last_seen": "2027-01-01T06:50:00.359485+00:00",
+      "last_seen": "2027-01-02T06:06:30.828314+00:00",
       "stale": false,
       "price_history": [
         {
@@ -1634,7 +1634,7 @@
       "availability": "unknown",
       "published": "22.12.2026",
       "first_seen": "2026-10-21T04:43:52.379702+00:00",
-      "last_seen": "2027-01-01T06:50:00.359485+00:00",
+      "last_seen": "2027-01-02T06:06:30.828314+00:00",
       "stale": false,
       "price_history": [
         {
@@ -6607,7 +6607,7 @@
       "availability": "unknown",
       "published": "01.12.2026",
       "first_seen": "2026-12-01T16:02:07.005565+00:00",
-      "last_seen": "2027-01-01T06:50:00.359485+00:00",
+      "last_seen": "2027-01-02T06:06:30.828314+00:00",
       "stale": false,
       "price_history": [
         {
@@ -6664,7 +6664,7 @@
       "availability": "unknown",
       "published": "01.12.2026",
       "first_seen": "2026-12-02T21:37:10.451276+00:00",
-      "last_seen": "2027-01-01T06:50:00.359485+00:00",
+      "last_seen": "2027-01-02T06:06:30.828314+00:00",
       "stale": false,
       "price_history": [
         {
@@ -6717,7 +6717,7 @@
       "availability": "unknown",
       "published": "03.12.2026",
       "first_seen": "2026-12-04T01:03:25.651012+00:00",
-      "last_seen": "2027-01-01T06:50:00.359485+00:00",
+      "last_seen": "2027-01-02T06:06:30.828314+00:00",
       "stale": false,
       "price_history": [
         {
@@ -6770,7 +6770,7 @@
       "availability": "unknown",
       "published": "03.12.2026",
       "first_seen": "2026-12-04T01:03:25.651012+00:00",
-      "last_seen": "2027-01-01T06:50:00.359485+00:00",
+      "last_seen": "2027-01-02T06:06:30.828314+00:00",
       "stale": false,
       "price_history": [
         {
@@ -6827,7 +6827,7 @@
       "availability": "unknown",
       "published": "08.12.2026",
       "first_seen": "2026-12-08T10:54:20.864409+00:00",
-      "last_seen": "2027-01-01T06:50:00.359485+00:00",
+      "last_seen": "2027-01-02T06:06:30.828314+00:00",
       "stale": false,
       "price_history": [
         {
@@ -6880,7 +6880,7 @@
       "availability": "unknown",
       "published": "08.12.2026",
       "first_seen": "2026-12-08T10:54:20.864409+00:00",
-      "last_seen": "2027-01-01T06:50:00.359485+00:00",
+      "last_seen": "2027-01-02T06:06:30.828314+00:00",
       "stale": false,
       "price_history": [
         {
@@ -6933,7 +6933,7 @@
       "availability": "unknown",
       "published": "03.12.2026",
       "first_seen": "2026-12-08T10:54:20.864409+00:00",
-      "last_seen": "2027-01-01T06:50:00.359485+00:00",
+      "last_seen": "2027-01-02T06:06:30.828314+00:00",
       "stale": false,
       "price_history": [
         {
@@ -6986,7 +6986,7 @@
       "availability": "unknown",
       "published": "10.12.2026",
       "first_seen": "2026-12-10T14:27:03.505944+00:00",
-      "last_seen": "2027-01-01T06:50:00.359485+00:00",
+      "last_seen": "2027-01-02T06:06:30.828314+00:00",
       "stale": false,
       "price_history": [
         {
@@ -7092,7 +7092,7 @@
       "availability": "unknown",
       "published": "22.12.2026",
       "first_seen": "2026-12-23T05:57:58.993334+00:00",
-      "last_seen": "2027-01-01T06:50:00.359485+00:00",
+      "last_seen": "2027-01-02T06:06:30.828314+00:00",
       "stale": false,
       "price_history": [
         {
@@ -7145,7 +7145,7 @@
       "availability": "unknown",
       "published": "26.12.2026",
       "first_seen": "2026-12-27T05:41:18.906472+00:00",
-      "last_seen": "2027-01-01T06:50:00.359485+00:00",
+      "last_seen": "2027-01-02T06:06:30.828314+00:00",
       "stale": false,
       "price_history": [
         {
@@ -7198,7 +7198,7 @@
       "availability": "unknown",
       "published": "31.12.2026",
       "first_seen": "2027-01-01T06:50:00.359485+00:00",
-      "last_seen": "2027-01-01T06:50:00.359485+00:00",
+      "last_seen": "2027-01-02T06:06:30.828314+00:00",
       "stale": false,
       "price_history": [
         {
